@@ -2,6 +2,10 @@
 
 Mini Vendor Management System with React + TypeScript frontend and FastAPI backend.
 
+## Screenshot
+
+![Vendor Onboarding Portal](frontend/public/vendor-onboarding-preview.png)
+
 ## Backend (FastAPI)
 
 ```bash
